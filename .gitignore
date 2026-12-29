@@ -1,0 +1,10 @@
+# 個人設定與機密一律不進倉庫
+*.local.md
+*.local.json
+.env
+*.env
+*.bak-*
+.notion/
+__pycache__/
+.DS_Store
+scripts/scan_patterns.local
